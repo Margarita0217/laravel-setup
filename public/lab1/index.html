@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма привітання</title>
+</head>
+<body>
+    <h1>Введіть ваші дані</h1>
+
+    <!-- відправляємо дані методом POST у process.php -->
+    <form action="process.php" method="post">
+        <p>
+            <label for="first_name">Ім'я:</label><br>
+            <input type="text" id="first_name" name="first_name">
+        </p>
+        <p>
+            <label for="last_name">Прізвище:</label><br>
+            <input type="text" id="last_name" name="last_name">
+        </p>
+        <button type="submit">Надіслати</button>
+    </form>
+</body>
+</html>
