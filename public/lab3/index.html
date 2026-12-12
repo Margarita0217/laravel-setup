@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 — Файли</title>
+</head>
+<body>
+    <h1>Лабораторна робота №3</h1>
+
+    <h2>1. Завантаження зображення</h2>
+    <p>Можна завантажити png, jpg або jpeg, розміром не більше 2 МБ.</p>
+
+    <!-- enctype="multipart/form-data" потрібен, щоб файл взагалі відправився -->
+    <form action="process.php" method="post" enctype="multipart/form-data">
+        <p>
+            <input type="file" name="userfile" accept=".png,.jpg,.jpeg">
+        </p>
+        <input type="submit" value="Завантажити">
+    </form>
+
+    <hr>
+
+    <h2>2. Запис тексту у файл log.txt</h2>
+
+    <form action="text.php" method="post">
+        <p>
+            <label for="text">Ваш текст:</label><br>
+            <textarea id="text" name="text" rows="4" cols="40"></textarea>
+        </p>
+        <button type="submit">Записати</button>
+    </form>
+
+    <hr>
+
+    <p>
+        <a href="text.php">Переглянути log.txt</a> |
+        <a href="list.php">Список завантажених файлів</a>
+    </p>
+</body>
+</html>
